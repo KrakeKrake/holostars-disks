@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "holostar_disks",
+  "version": "${version}",
+  "name": "Holostar Disks",
+  "description": "Adds soime holostars music discs!",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/holostar_disks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.krake.holostar_disks.client.Holostar_disksDataGenerator"
+    ],
+    "client": [
+      "org.krake.holostar_disks.client.Holostar_disksClient"
+    ],
+    "main": [
+      "org.krake.holostar_disks.Holostar_disks"
+    ]
+  },
+  "mixins": [
+    "holostar_disks.mixins.json",
+    {
+      "config": "holostar_disks.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
