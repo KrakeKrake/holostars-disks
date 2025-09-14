@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "holostar_disks_java:item/suspicious_substance"
+    "model": "holostar_disks:item/suspicious_substance"
   }
 }

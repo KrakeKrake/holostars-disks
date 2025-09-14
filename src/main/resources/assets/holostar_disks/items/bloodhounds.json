@@ -1,6 +1,6 @@
 {
-  "sus_model": {
+  "model": {
     "type": "minecraft:model",
-    "model": "holostar_disks:item/suspicious_substance"
+    "model": "holostar_disks:item/bloodhounds"
   }
 }

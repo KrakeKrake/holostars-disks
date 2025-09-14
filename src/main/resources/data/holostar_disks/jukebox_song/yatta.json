@@ -1,8 +1,8 @@
 {
   "comparator_output": 15,
   "description": {
-    "translate": "item.holostar_disks.always_tied.desc"
+    "translate": "item.holostar_disks.yatta.desc"
   },
-  "length_in_seconds": 145.0,
-  "sound_event": "holostar_disks:always_tied"
+  "length_in_seconds": 236.0,
+  "sound_event": "holostar_disks:yatta"
 }

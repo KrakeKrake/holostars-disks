@@ -1,3 +1,28 @@
 {
-  "item.holostar_disks_java.suspicious_substance": "Suspicious Substance"
+  "item.holostar_disks.suspicious_substance": "Suspicious Substance",
+  "item.holostar_disks.suspicious_substance.desc": "Some say it's ender sugar...",
+
+  "item.holostar_disks.always_tied": "Music Disk",
+  "item.holostar_disks.always_tied.desc": "TEMPUS - Always Tied",
+
+  "item.holostar_disks.bloodhounds": "Music Disk",
+  "item.holostar_disks.bloodhounds.desc": "ARMIS - BLOODHOUNDS",
+
+  "item.holostar_disks.flex": "Music Disk",
+  "item.holostar_disks.flex.desc": "Tempus - Flex",
+
+  "item.holostar_disks.takeem_down": "Music Disk",
+  "item.holostar_disks.takeem_down.desc": "ARMIS - Take'em Down",
+
+  "item.holostar_disks.top_of_the_world": "Music Disk",
+  "item.holostar_disks.top_of_the_world.desc": "Tempus HQ - Top Of The World",
+
+  "item.holostar_disks.unchained": "Music Disk",
+  "item.holostar_disks.unchained.desc": "Tempus - UNCHAINED",
+
+  "item.holostar_disks.woven_fates": "Music Disk",
+  "item.holostar_disks.woven_fates.desc": "Tempus - Woven Fates",
+
+  "item.holostar_disks.yatta": "Music Disk",
+  "item.holostar_disks.yatta.desc": "Tempus - YATTA"
 }

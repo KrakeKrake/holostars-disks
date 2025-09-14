@@ -1,0 +1,81 @@
+{
+  "always_tied": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:always_tied",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "bloodhounds": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:bloodhounds",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "flex": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:flex",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "takeem_down": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:takeem_down",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "top_of_the_world": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:top_of_the_world",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "unchained": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:unchained",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "woven_fates": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:woven_fates",
+        "stream": true
+      }
+    ]
+
+  },
+
+  "yatta": {
+    "sounds":[
+      {
+        "Name": "holostar_disks:yatta",
+        "stream": true
+      }
+    ]
+
+  }
+}
